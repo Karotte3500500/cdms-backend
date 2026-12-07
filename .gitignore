@@ -33,3 +33,10 @@ appsettings.*.local.json
 
 # Logs
 *.log
+
+# Local SQLite and uploaded photos
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+/data/photos/
