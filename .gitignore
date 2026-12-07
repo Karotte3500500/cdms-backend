@@ -1,0 +1,35 @@
+# .NET build outputs
+bin/
+obj/
+
+# IDE and user-specific files
+.vs/
+.idea/
+.vscode/
+.DS_Store
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Test and coverage outputs
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+/.aws/
+appsettings.Local.json
+appsettings.*.Local.json
+appsettings.local.json
+appsettings.*.local.json
+*.pfx
+*.p12
+
+# Logs
+*.log
